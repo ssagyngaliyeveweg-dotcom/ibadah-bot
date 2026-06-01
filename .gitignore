@@ -1,0 +1,6 @@
+tracker.db
+bot_run.log
+bot_out.txt
+bot_err.txt
+bot_output.txt
+__pycache__/
