@@ -15,6 +15,7 @@ import sqlite3
 import datetime
 import calendar
 import threading
+import asyncio
 import os
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from zoneinfo import ZoneInfo
@@ -359,10 +360,7 @@ def start_health_server():
 
 
 # ---------------------- ЗАПУСК ----------------------
-def main():
-    init_db()
-    start_health_server()
-
+async def run_bot():
     app = Application.builder().token(TOKEN).build()
     app.add_handler(CommandHandler("start", cmd_start))
     app.add_handler(CommandHandler("today", cmd_today))
@@ -376,8 +374,17 @@ def main():
             time=datetime.time(hour=REMIND_HOUR, minute=REMIND_MINUTE, tzinfo=TZ),
         )
 
-    print("Bot started. Press Ctrl+C to stop.", flush=True)
-    app.run_polling(drop_pending_updates=True)
+    async with app:
+        await app.start()
+        await app.updater.start_polling(drop_pending_updates=True)
+        print("Bot started. Press Ctrl+C to stop.", flush=True)
+        await asyncio.Event().wait()
+
+
+def main():
+    init_db()
+    start_health_server()
+    asyncio.run(run_bot())
 
 
 if __name__ == "__main__":
