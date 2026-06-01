@@ -14,7 +14,6 @@
 import sqlite3
 import datetime
 import calendar
-import time
 import threading
 import os
 from http.server import HTTPServer, BaseHTTPRequestHandler
@@ -364,30 +363,21 @@ def main():
     init_db()
     start_health_server()
 
-    while True:
-        try:
-            app = Application.builder().token(TOKEN).build()
-            app.add_handler(CommandHandler("start", cmd_start))
-            app.add_handler(CommandHandler("today", cmd_today))
-            app.add_handler(CommandHandler("month", cmd_month))
-            app.add_handler(CallbackQueryHandler(on_callback))
-            app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, on_text))
+    app = Application.builder().token(TOKEN).build()
+    app.add_handler(CommandHandler("start", cmd_start))
+    app.add_handler(CommandHandler("today", cmd_today))
+    app.add_handler(CommandHandler("month", cmd_month))
+    app.add_handler(CallbackQueryHandler(on_callback))
+    app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, on_text))
 
-            if app.job_queue is not None:
-                app.job_queue.run_daily(
-                    send_daily_reminder,
-                    time=datetime.time(hour=REMIND_HOUR, minute=REMIND_MINUTE, tzinfo=TZ),
-                )
+    if app.job_queue is not None:
+        app.job_queue.run_daily(
+            send_daily_reminder,
+            time=datetime.time(hour=REMIND_HOUR, minute=REMIND_MINUTE, tzinfo=TZ),
+        )
 
-            print("Bot started. Press Ctrl+C to stop.", flush=True)
-            app.run_polling(drop_pending_updates=True)
-            break
-        except Exception as e:
-            if "Conflict" in str(e):
-                print(f"Conflict detected, retrying in 65s... ({e})", flush=True)
-                time.sleep(65)
-            else:
-                raise
+    print("Bot started. Press Ctrl+C to stop.", flush=True)
+    app.run_polling(drop_pending_updates=True)
 
 
 if __name__ == "__main__":
