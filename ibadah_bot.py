@@ -17,6 +17,7 @@ import calendar
 import threading
 import asyncio
 import os
+import time
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from zoneinfo import ZoneInfo
 
@@ -384,7 +385,13 @@ async def run_bot():
 def main():
     init_db()
     start_health_server()
-    asyncio.run(run_bot())
+    while True:
+        try:
+            asyncio.run(run_bot())
+            break
+        except Exception as e:
+            print(f"Bot crashed: {e}. Restarting in 65s...", flush=True)
+            time.sleep(65)
 
 
 if __name__ == "__main__":
