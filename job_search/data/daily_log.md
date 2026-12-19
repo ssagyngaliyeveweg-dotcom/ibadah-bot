@@ -14,3 +14,8 @@
 
 ## 2026-12-16 (вручную, поиск за 4 дня, фикс от 40 тыс.)
 - 21 Consult B2B AI 2001590590 (80–100k), EAA Event koordinátor 2001591304 (45k), GROWTH VENTURES Property Manager 2001586565 (100–120k), SSGH Specialista přijímacího řízení 2001537972 (40–48k), GuideVision Office Manager 2001589487 (55–70k, EN). Резюме 254–258.
+
+## 2026-12-19 (дневной запуск по расписанию; push не прошёл, внесено вручную)
+- Renturi KAM B2B 2001594647 (80–100k), Prague Civil Society Centre Events coordinator 2001596424 (52–58k, EN), BTL partner & media junior project/event manager 2001595963 (40–70k, IČO), Panorama by Verdi Hotels Sales Operations Executive MICE 2001580354 (40–45k), 21 Consult Real Estate & Expansion Manager beta.jobs.cz/nabidka/5309ef2f-8589-47a0-b929-bd77322c75af (80–110k). Резюме 259–263.
+- Подай сам: O2 Obchodník Junior 2001184843 (60–90k), ManpowerGroup KAM nemovitosti 2001589352 (60–80k).
+- 17–18.12: записей нет.
