@@ -19,3 +19,8 @@
 - Renturi KAM B2B 2001594647 (80–100k), Prague Civil Society Centre Events coordinator 2001596424 (52–58k, EN), BTL partner & media junior project/event manager 2001595963 (40–70k, IČO), Panorama by Verdi Hotels Sales Operations Executive MICE 2001580354 (40–45k), 21 Consult Real Estate & Expansion Manager beta.jobs.cz/nabidka/5309ef2f-8589-47a0-b929-bd77322c75af (80–110k). Резюме 259–263.
 - Подай сам: O2 Obchodník Junior 2001184843 (60–90k), ManpowerGroup KAM nemovitosti 2001589352 (60–80k).
 - 17–18.12: записей нет.
+
+## 2026-12-21 (вечерний запуск по расписанию; push не прошёл, внесено вручную 22.12)
+- Folklore Garden Event Manager 2001601784 (53–56k), JOBSTART International Account Manager 2001597665 (60–90k), JOBSTART International Project Specialist 2001597538 (60–80k), mBlue BDM 2001469839 (70k fix), ALARIS obchodní zástupce 2001576446 (70–140k), GBH Academy Back Office Manager 2001570679 (50–80k), SYNERGIE Assistant HR 2001596281 (60–70k), stavba&design Marketing Executive 2001490321 (60–70k), Everbot B2B AI 2001596263 (50–100k), Projects 4GASTRONOMY Sales Manager 2001557037 (40–60k). Резюме 264–273.
+- Подай сам: BAT Key Account Specialista 2001601911, ProfesKontakt Recepční/Office Manager 2001598137, TITBIT KAM Čelákovice 2001569610.
+- 19.12 вечер, 20.12, 21.12 днём: записей нет.
